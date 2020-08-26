@@ -1,6 +1,8 @@
-# How do I download private videos?
+# How do I download private videos and playlists?
 
 To download private videos youtube-dl-gui needs to login to your account, otherwise it cannot access your private videos. Don't worry, youtube-dl-gui will not touch anything, it will only download the video. Youtube-dl-gui uses cookies to authenticate with YouTube, in order to provide the cookies you can use an extension called 'cookies.txt'. This will create a file of the required YouTube cookies.
+
+This tutorial works for playlists too!
 
 1. Install [cookies.txt for chrome](https://chrome.google.com/webstore/detail/cookiestxt/njabckikapfpffapmjgojcnbfjonfjfg?hl=en), or [install it for firefox](https://addons.mozilla.org/en-US/firefox/addon/cookies-txt/).
 2. Navigate to [youtube.com](https://youtube.com).
