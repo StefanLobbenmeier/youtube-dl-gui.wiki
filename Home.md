@@ -1,9 +1,14 @@
 # youtube-dl-gui - Wiki
-This wiki contains tutorials and additional info about youtube-dl-gui.
+This wiki contains documentation and help pages for youtube-dl-gui.
+
+## Help pages
+- [Settings](https://github.com/jely2002/youtube-dl-gui/wiki/Settings)
+- [Errors](https://github.com/jely2002/youtube-dl-gui/wiki/Errors)
 
 ## Tutorials
 - [Private videos & playlists](https://github.com/jely2002/youtube-dl-gui/wiki/Tutorial:-Private-videos-&-playlists)
 
 ## Additional info
 - [Dev.to blog post](https://dev.to/jely2002/youtube-dl-gui-10lk)
+- [Deprecated private videos tutorial](https://github.com/jely2002/youtube-dl-gui/wiki/Tutorial:-Private-videos-&-playlists-1.8.7)
 
