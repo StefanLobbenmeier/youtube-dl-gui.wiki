@@ -1,0 +1,1 @@
+Empty stub for the settings help page (v2.0.0)
