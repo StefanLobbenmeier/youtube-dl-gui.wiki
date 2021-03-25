@@ -6,9 +6,9 @@ This wiki contains documentation and help pages for youtube-dl-gui.
 - [Errors](https://github.com/jely2002/youtube-dl-gui/wiki/Errors)
 
 ## Tutorials
-- [Private videos & playlists](https://github.com/jely2002/youtube-dl-gui/wiki/Tutorial:-Private-videos-&-playlists)
+- [Private videos & playlists](https://github.com/jely2002/youtube-dl-gui/wiki/Private-videos-&-playlists-2.0.0)
 
 ## Additional info
 - [Dev.to blog post](https://dev.to/jely2002/youtube-dl-gui-10lk)
-- [Deprecated private videos tutorial](https://github.com/jely2002/youtube-dl-gui/wiki/Tutorial:-Private-videos-&-playlists-1.8.7)
+- [Deprecated private videos tutorial](https://github.com/jely2002/youtube-dl-gui/wiki/Private-videos-&-playlists-1.8.7)
 
