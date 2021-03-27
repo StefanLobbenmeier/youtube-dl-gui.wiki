@@ -3,12 +3,11 @@
 * [Private or non-existent playlist](#private-or-non-existent-playlist)
 * [Private or removed video](#private-or-removed-video)
 * [No connection could be made](#no-connection-could-be-made)
-* [Unable to extract initial data]()
-* [Too many requests (429)]()
-* [Possible broken extractor (404)]()
-* [URL not supported]()
-* [Incomplete video ID]()
-* [ffmpeg not found]()
+* [Unable to extract initial data](#unable-to-extract-initial-data)
+* [Too many requests (429)](#too-many-requests-429)
+* [Possible broken extractor (404)](#possible-broken-extractor-404)
+* [URL not supported](#url-not-supported)
+* [Incomplete video ID](#incomplete-video-id)
 * [Unhandled error](#unhandled-error)
 
 ## No authentication
@@ -71,20 +70,13 @@ The service has soft banned or ratelimited you. This can happen when you downloa
 ## Incomplete video ID
 **Trigger**: `Incomplete YouTube ID`
 
-**Cause**: Work in progress.
+**Cause**: The URL you are trying to download contains an incomplete video ID.
 
-**Solution**: Work in progress.
-
-## ffmpeg not found
-**Trigger**: `ffmpeg or avconv not found`
-
-**Cause**: Work in progress.
-
-**Solution**: Work in progress.
+**Solution**: Double check the URL and make sure it is correct.
 
 ## Unhandled error
 **Trigger**: `ERROR:`
 
-**Cause**: Work in progress.
+**Cause**: An unknown error occurred. To get more info about what went wrong you may click on 'Full error'.
 
-**Solution**: Work in progress.
+**Solution**: Report the error to the developer by clicking 'report'.
