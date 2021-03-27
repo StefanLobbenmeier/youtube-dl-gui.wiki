@@ -1,3 +1,5 @@
+This page contains an overview of all the errors in youtube-dl-gui. Where possible a cause and solution is given as well.
+
 # Index
 * [No authentication](#no-authentication)
 * [Private or non-existent playlist](#private-or-non-existent-playlist)
