@@ -12,14 +12,14 @@ Auto-update:
 * [Auto-update app](#auto-update-app)
 
 Output:
-* [Attempt to use output format]()
-* [Save metadata]()
-* [Save thumbnail as file]()
-* [Keep unmerged files]()
+* [Attempt to use output format](#attempt-to-use-output-format)
+* [Save metadata](#save-metadata)
+* [Save thumbnail as file](#save-thumbnail-as-file)
+* [Keep unmerged files](#keep-unmerged-files)
 
 Advanced:
-* [Spoof user-agent]()
-* [Split playlists into separate videos]()
+* [Spoof user-agent](#spoof-user-agent)
+* [Split playlists into separate videos](#split-playlists-into-separate-videos)
 
 ## Download size calculation
 **Default value**: `click to calculate`
