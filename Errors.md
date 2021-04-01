@@ -10,6 +10,7 @@ This page contains an overview of all the errors in youtube-dl-gui. Where possib
 * [Possible broken extractor (404)](#possible-broken-extractor-404)
 * [URL not supported](#url-not-supported)
 * [Incomplete video ID](#incomplete-video-id)
+* [No write permission](#no-write-permission)
 * [Unhandled error](#unhandled-error)
 
 ## No authentication
@@ -75,6 +76,13 @@ The service has soft banned or ratelimited you. This can happen when you downloa
 **Cause**: The URL you are trying to download contains an incomplete video ID.
 
 **Solution**: Double check the URL and make sure it is correct.
+
+## No write permission
+**Trigger**: unable to open for writing: [Errno 95]
+
+**Cause**: You do not have write permission for the folder you are trying to download a video to.
+
+**Solution**: Give yourself write permissions for this folder. Check out this [linux tutorial](https://www.pluralsight.com/blog/it-ops/linux-file-permissions) on how to do that.
 
 ## Unhandled error
 **Trigger**: `ERROR:`
