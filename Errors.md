@@ -11,6 +11,10 @@ This page contains an overview of all the errors in youtube-dl-gui. Where possib
 * [URL not supported](#url-not-supported)
 * [Incomplete video ID](#incomplete-video-id)
 * [No write permission](#no-write-permission)
+* [Unable to launch YTDL](#unable-to-launch-ytdl)
+* [SSL verification failed](#ssl-verification-failed)
+* [Max fragment retries reached](#max-fragment-retries-reached)
+* [Connection timed out](#connection-timed-out)
 * [Unhandled error](#unhandled-error)
 
 ## No authentication
@@ -78,11 +82,39 @@ The service has soft banned or ratelimited you. This can happen when you downloa
 **Solution**: Double check the URL and make sure it is correct.
 
 ## No write permission
-**Trigger**: unable to open for writing: [Errno 95]
+**Trigger**: `unable to open for writing: [Errno 95]`
 
 **Cause**: You do not have write permission for the folder you are trying to download a video to.
 
 **Solution**: Give yourself write permissions for this folder. Check out this [linux tutorial](https://www.pluralsight.com/blog/it-ops/linux-file-permissions) on how to do that.
+
+## Unable to launch YTDL
+**Trigger**: `returned an empty object`
+
+**Cause**: You might be missing a dependency that YTDL needs.
+
+**Solution**: On linux make sure you have python installed. On windows make sure you have the [Microsoft Visual C++ 2010 Redistributable Package (x86)](https://www.microsoft.com/en-us/download/details.aspx?id=5555) installed. 
+
+## SSL verification failed
+**Trigger**: `SSL: CERTIFICATE_VERIFY_FAILED`
+
+**Cause**: The service you are trying to download from does not have a valid SSL (https) certificate. Or it can't be verified for some reason.
+
+**Solution**: Try the URL with http instead of https, or wait for the service to restore their SSL (https) certificate.
+
+## Max fragment retries reached
+**Trigger**: `giving up after 10 fragment retries`
+
+**Cause**: The service did not respond with a fragment after 10 tries. A fragment is a part of a video that gets downloaded, after all these fragments are downloaded they get merged into the video. This error happens when YTDL can't download a fragment after 10 tries and it gives up.
+
+**Solution**: Try again and hope it works this time. This error is mostly caused by an unstable network connection.
+
+## Connection timed out
+**Trigger**: `EOF occurred in violation of protocol`
+
+**Cause**: While setting up a secure SSL connection the connection timed out. Most of the time this is caused by an unstable network.
+
+**Solution**: Try it again and hope it works this time. Or use http in the URL instead of https.
 
 ## Unhandled error
 **Trigger**: `ERROR:`
