@@ -15,6 +15,7 @@ This page contains an overview of all the errors in youtube-dl-gui. Where possib
 * [SSL verification failed](#ssl-verification-failed)
 * [Max fragment retries reached](#max-fragment-retries-reached)
 * [Connection timed out](#connection-timed-out)
+* [Connection reset](#connection-reset)
 * [Unhandled error](#unhandled-error)
 
 ## No authentication
@@ -115,6 +116,13 @@ The service has soft banned or ratelimited you. This can happen when you downloa
 **Cause**: While setting up a secure SSL connection the connection timed out. Most of the time this is caused by an unstable network.
 
 **Solution**: Try it again and hope it works this time. Or use http in the URL instead of https.
+
+## Connection reset
+**Trigger**: `[WinError 10054]`
+
+**Cause**: An unstable network, a server timeout, or a proxy server can cause this error.
+
+**Solution**: Try it again and hope it works this time. Make sure to disconnect from any proxy servers you are connected to.
 
 ## Unhandled error
 **Trigger**: `ERROR:`
