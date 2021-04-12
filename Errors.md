@@ -16,6 +16,7 @@ This page contains an overview of all the errors in youtube-dl-gui. Where possib
 * [Max fragment retries reached](#max-fragment-retries-reached)
 * [Connection timed out](#connection-timed-out)
 * [Connection reset](#connection-reset)
+* [File in use by another process](#file-in-use-by-another-process)
 * [Unhandled error](#unhandled-error)
 
 ## No authentication
@@ -123,6 +124,13 @@ The service has soft banned or ratelimited you. This can happen when you downloa
 **Cause**: An unstable network, a server timeout, or a proxy server can cause this error.
 
 **Solution**: Try it again and hope it works this time. Make sure to disconnect from any proxy servers you are connected to.
+
+## File in use by another process
+**Trigger**: `[WinError 32]`
+
+**Cause**: This can happen if you open a file while it is downloading. It can also happen when a cloud service such as Dropbox or OneDrive is interfering with the file, such as uploading it.
+
+**Solution**: Download to a folder not synced by a cloud service, or disable the cloud service. Make sure to not open the file until it is downloaded.
 
 ## Unhandled error
 **Trigger**: `ERROR:`
