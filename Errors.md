@@ -20,7 +20,7 @@ This page contains an overview of all the errors in youtube-dl-gui. Where possib
 * [Unhandled error](#unhandled-error)
 
 ## No authentication
-**Trigger**: `ERROR: private video`
+**Trigger**: `ERROR: private video || ERROR: This video is only available for registered users`
 
 **Cause**: This error occurs when ytdl tries to download a video that is private and or requires you to be logged in.
 
