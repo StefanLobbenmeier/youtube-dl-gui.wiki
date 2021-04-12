@@ -130,7 +130,7 @@ The service has soft banned or ratelimited you. This can happen when you downloa
 
 **Cause**: This can happen if you open a file while it is downloading. It can also happen when a cloud service such as Dropbox or OneDrive is interfering with the file, such as uploading it.
 
-**Solution**: Download to a folder not synced by a cloud service, or disable the cloud service. Make sure to not open the file until it is downloaded.
+**Solution**: Download to a folder not synced by a cloud service, or disable the cloud service. Make sure not to open the file until it has been completely downloaded.
 
 ## Unhandled error
 **Trigger**: `ERROR:`
