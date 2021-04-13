@@ -2,6 +2,7 @@ This page contains an overview of all the errors in youtube-dl-gui. Where possib
 
 # Index
 * [No authentication](#no-authentication)
+* [Members-only content](#members-only-content)
 * [Private or non-existent playlist](#private-or-non-existent-playlist)
 * [Private or removed video](#private-or-removed-video)
 * [No connection could be made](#no-connection-could-be-made)
@@ -24,7 +25,14 @@ This page contains an overview of all the errors in youtube-dl-gui. Where possib
 
 **Cause**: This error occurs when ytdl tries to download a video that is private and or requires you to be logged in.
 
-**Solution**: Try authenticating using cookies. For more info about this see the [tutorial](https://github.com/jely2002/youtube-dl-gui/wiki/Private-videos-&-playlists-2.0.0).
+**Solution**: Try authenticating using cookies. For more info about this see the [tutorial](https://github.com/jely2002/youtube-dl-gui/wiki/Private-videos-&-playlists-2.0.0). 
+
+## Members-only content
+**Trigger**: `ERROR: Join this channel to get access to members-only content`
+
+**Cause**: This error occurs when a video is for members only and thus cannot be accessed without authentication.
+
+**Solution**: If you are a member of this content creator, try authenticating using cookies. For more info about this see the [tutorial](https://github.com/jely2002/youtube-dl-gui/wiki/Private-videos-&-playlists-2.0.0).
 
 ## Private or non-existent playlist
 **Trigger**: `ERROR: The playlist does not exist`
