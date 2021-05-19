@@ -1,4 +1,4 @@
-This page is contains an overview and explanation of all the settings in youtube-dl-gui v2.0.0.
+This page is contains an overview and explanation of all the settings in youtube-dl-gui v2.1.2
 
 # Index
 
