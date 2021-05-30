@@ -2,6 +2,7 @@
 This wiki contains documentation and help pages for youtube-dl-gui.
 
 ## Help pages
+- [FAQ](https://github.com/jely2002/youtube-dl-gui/wiki/FAQ)
 - [Settings](https://github.com/jely2002/youtube-dl-gui/wiki/Settings)
 - [Errors](https://github.com/jely2002/youtube-dl-gui/wiki/Errors)
 
