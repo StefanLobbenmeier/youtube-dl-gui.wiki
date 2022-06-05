@@ -29,4 +29,5 @@ This tutorial explains how to download private videos & playlists, or rather: vi
 ---
 6. Try downloading a video that you need to be logged in for, it should now work!
 
+
 Still not working? Create a [new issue](https://github.com/jely2002/youtube-dl-gui/issues) and I will take a look at it.
