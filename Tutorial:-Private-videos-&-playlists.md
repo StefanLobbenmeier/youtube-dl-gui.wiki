@@ -1,14 +1,7 @@
 This tutorial explains how to download private videos & playlists, or rather: videos you need to be logged in for. I can't guarantee this will work for every service out there, but it for sure works with YouTube.
 
 ---
-1. First we need to extract cookies from the service e.g. YouTube. This can be done using an extension for [Chrome](https://chrome.google.com/webstore/detail/get-cookiestxt/bgaddhkoddajcdgocldbbfleckgcbcid) or [Firefox](https://addons.mozilla.org/en-US/firefox/addon/cookies-txt).
-
-![screenshot depicting step 1](https://i.imgur.com/uA21hzx.png)
-
----
-2. After you have installed the extension go ahead and navigate to the service. Make sure you are logged into the service for this step. Now export the cookies using the extension you just installed.
-
-![screenshot depicting step 2](https://i.imgur.com/AiCvRuS.png)
+1. First we need to extract cookies from the service e.g. YouTube. This can be done using an extension. Do not use get cookies.txt, which was a previous recommendation, but it changed and leaks your authentication to the developer. See this issue for more information: https://github.com/StefanLobbenmeier/youtube-dl-gui/issues/149
 
 ---
 3. Now go to youtube-dl-gui and press the key icon to setup authentication using cookies.
