@@ -25,28 +25,28 @@ This page contains an overview of all the errors in youtube-dl-gui. Where possib
 
 **Cause**: This error occurs when ytdl tries to download a video that is private and or requires you to be logged in.
 
-**Solution**: Try authenticating using cookies. For more info about this see the [tutorial](https://github.com/jely2002/youtube-dl-gui/wiki/Private-videos-&-playlists-2.0.0). 
+**Solution**: Try authenticating using cookies. For more info about this see the [tutorial](https://github.com/StefanLobbenmeier/youtube-dl-gui/wiki/Private-videos-&-playlists-2.0.0). 
 
 ## Members-only content
 **Trigger**: `ERROR: Join this channel to get access to members-only content`
 
 **Cause**: This error occurs when a video is for members only and thus cannot be accessed without authentication.
 
-**Solution**: If you are a member of this content creator, try authenticating using cookies. For more info about this see the [tutorial](https://github.com/jely2002/youtube-dl-gui/wiki/Private-videos-&-playlists-2.0.0).
+**Solution**: If you are a member of this content creator, try authenticating using cookies. For more info about this see the [tutorial](https://github.com/StefanLobbenmeier/youtube-dl-gui/wiki/Private-videos-&-playlists-2.0.0).
 
 ## Private or non-existent playlist
 **Trigger**: `ERROR: The playlist does not exist`
 
 **Cause**: This error occurs when a playlist you are trying to download does not exist or is made private.
 
-**Solution**: If you are certain the playlist exists you may have to authenticate using cookies. For more info about authentication see the [tutorial](https://github.com/jely2002/youtube-dl-gui/wiki/Private-videos-&-playlists-2.0.0).
+**Solution**: If you are certain the playlist exists you may have to authenticate using cookies. For more info about authentication see the [tutorial](https://github.com/StefanLobbenmeier/youtube-dl-gui/wiki/Private-videos-&-playlists-2.0.0).
 
 ## Private or removed video
 **Trigger**: `metadata.formats is not iterable`
 
 **Cause**: This error occurs when ytdl returns an empty format header. This can mean that the video has not finished processing, is private or may not even exist.
 
-**Solution**: If you are certain the video exists, wait for the video to finish processing or [authenticate using cookies](https://github.com/jely2002/youtube-dl-gui/wiki/Private-videos-&-playlists-2.0.0).
+**Solution**: If you are certain the video exists, wait for the video to finish processing or [authenticate using cookies](https://github.com/StefanLobbenmeier/youtube-dl-gui/wiki/Private-videos-&-playlists-2.0.0).
 
 ## No connection could be made
 **Trigger**: `getaddrinfo failed`
